@@ -2,7 +2,7 @@
 
 Full incident response reports written from tabletop exercises I worked as **technical lead**: owning the investigation, scope, evidence, analyst tasking and containment recommendations, while a separate incident controller handled approvals, leadership updates and outside notifications.
 
-> **Training exercises, fictional data.** The organizations, systems, accounts, addresses and people in these reports are invented. Calendar dates and time zones weren't part of the exercises; where a report uses them, they were assigned and the report says so.
+> **Training exercises, fictional data.** The organizations, systems, accounts, addresses and people in these reports are invented. Where an exercise didn't set calendar dates or a time zone, the report assigns them and says so.
 
 ## Why these reports
 
@@ -17,6 +17,7 @@ Tabletop exercises test judgment: what to contain first, what evidence a reboot 
 | [IR&#8209;2026&#8209;03](IR-2026-03-password-spray-kerberoasting.md) | A password spray and Kerberoasting leading to payroll data theft | Windows authentication events, service account exposure, isolating the source |
 | [IR&#8209;2026&#8209;04](IR-2026-04-cfo-mailbox-fraud.md) | A CFO's mailbox used to redirect vendor payments through a rogue mail app | Persistence that survives a password reset, stopping the money first, cloud app approvals |
 | [IR&#8209;2026&#8209;05](IR-2026-05-ransomware-storm.md) | Ransomware spreading across servers during a storm outage | Ransomware containment, protecting backups, coordinating with the control room |
+| [IR&#8209;2026&#8209;06](IR-2026-06-relay-settings.md) | Protection relay settings changed at two substations through a phished contractor account | Grid safety before restoration, evidence before change, shared accounts and vendor access |
 
 ## Report structure
 
