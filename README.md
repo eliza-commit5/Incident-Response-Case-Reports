@@ -13,8 +13,9 @@ Tabletop exercises test judgment: what to contain first, what evidence a reboot 
 | Case | Scenario | Focus |
 |---|---|---|
 | [IR-2026-02](IR-2026-02-fiber-router.md) | A fiber router mirroring customer traffic to an outside address, driven from a forgotten test server | Network-device evidence, scoping everything the attacker could reach, closure criteria |
+| [IR-2026-04](IR-2026-04-cfo-mailbox-fraud.md) | A CFO's mailbox used to redirect vendor payments through a rogue mail app | Persistence that survives a password reset, stopping the money first, cloud app approvals |
 
-More reports in progress: a grid control-room intrusion, a password spray and Kerberoasting case, CFO mailbox fraud through a rogue OAuth app, and ransomware during a storm outage.
+More reports in progress: a grid control-room intrusion, a password spray and Kerberoasting case, and ransomware during a storm outage.
 
 ## Report structure
 
@@ -28,7 +29,7 @@ Every report follows the same outline:
 6. Containment, eradication and recovery: a decision log of my orders and why, plus who did what and when
 7. Indicators of compromise
 8. MITRE ATT&CK mapping
-9. What i'd do differently
+9. What I'd do differently
 10. Lessons learned and recommendations, each with an owner
 
 ## How I close an incident
