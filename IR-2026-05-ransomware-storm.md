@@ -147,7 +147,7 @@ My orders as technical lead, in order. Wording is cleaned up; what was ordered i
 
 Looking back at my own calls as technical lead:
 
-1. **Isolate the source first.** My first order suspended the account and preserved evidence, but didn't isolate the admin PC; I had to come back at 12:05 AM to ask whether it had been done. By then encryption had already started. The PC connected to five servers and an outside address should be the first thing cut off.
+1. **Isolate the source first.** My first order suspended the account and preserved evidence, but didn't isolate the admin PC; I had to come back at 12:05 AM to ask whether it had been done. My mistake was assuming it would have already been done because it was obvious to me. Lesson learned. By then encryption had already started. The PC connected to five servers and an outside address should be the first thing cut off.
 2. **Use the outside address.** I asked whether we had associated IP addresses, then didn't act on the answer. I'd block 203.0.113[.]60 at the border and search every system's connections for it, since any other host talking to it is a second foothold.
 3. **Ask how they got in.** My orders covered containment and recovery but not the entry point. The 2.5 hours between 9:15 and 11:40 PM is where the intruder got the admin account, and without it we can't be sure the way in is closed.
 4. **Know the logging before asking for it.** I sent the analyst to 4697 first, which was never enabled, and switched to 7045 later. Knowing which events are actually collected would have saved time when it mattered.
