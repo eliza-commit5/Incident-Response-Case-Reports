@@ -12,10 +12,11 @@ Tabletop exercises test judgment: what to contain first, what evidence a reboot 
 
 | Case | Scenario | Focus |
 |---|---|---|
+| [IR-2026-01](IR-2026-01-grid-control-intrusion.md) | An intruder operating a grid control screen and opening a substation breaker | Containment on control systems, ending live sessions, working with the system operator |
 | [IR-2026-02](IR-2026-02-fiber-router.md) | A fiber router mirroring customer traffic to an outside address, driven from a forgotten test server | Network-device evidence, scoping everything the attacker could reach, closure criteria |
+| [IR-2026-03](IR-2026-03-password-spray-kerberoasting.md) | A password spray and Kerberoasting leading to payroll data theft | Windows authentication events, service account exposure, isolating the source |
 | [IR-2026-04](IR-2026-04-cfo-mailbox-fraud.md) | A CFO's mailbox used to redirect vendor payments through a rogue mail app | Persistence that survives a password reset, stopping the money first, cloud app approvals |
-
-More reports in progress: a grid control-room intrusion, a password spray and Kerberoasting case, and ransomware during a storm outage.
+| [IR-2026-05](IR-2026-05-ransomware-storm.md) | Ransomware spreading across servers during a storm outage | Ransomware containment, protecting backups, coordinating with the control room |
 
 ## Report structure
 
