@@ -12,7 +12,7 @@ Tabletop exercises test judgment: what to contain first, what evidence a reboot 
 
 | Case | Scenario | Focus |
 |---|---|---|
-| [IR-2026-02](case-02-fiber-router/) | A fiber router mirroring customer traffic to an outside address, driven from a forgotten test server | Network-device evidence, scoping everything the attacker could reach, closure criteria |
+| [IR-2026-02](IR-2026-02-fiber-router.md) | A fiber router mirroring customer traffic to an outside address, driven from a forgotten test server | Network-device evidence, scoping everything the attacker could reach, closure criteria |
 
 More reports in progress: a grid control-room intrusion, a password spray and Kerberoasting case, CFO mailbox fraud through a rogue OAuth app, and ransomware during a storm outage.
 
