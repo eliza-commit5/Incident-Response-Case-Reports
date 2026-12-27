@@ -144,14 +144,16 @@ Mapped from the evidence in this report. Techniques marked *candidate* fit the e
 | Exfiltration | T1020.001 Automated Exfiltration: Traffic Duplication | Mirror session sending customer traffic outside |
 | Exfiltration | T1048 Exfiltration Over Alternative Protocol (*candidate*) | 4 GB from Router C; channel not established |
 
-## 9. What is still unknown
-
-- The two outside addresses, how much customer traffic was copied, and when copying began
-- How the intruder got from the engineer's account to the test server and the automation account
-- Whether the engineer's VPN account had MFA
-- What was in the 4 GB from Router C
-- Who else received the phishing email, and whether anyone else entered credentials
-- Final eradication and closure
+## 9. What I'd do differently
+ 
+Looking back at my own calls as technical lead:
+ 
+1. **Block the destination, not a port.** I ordered the outgoing port blocked before confirming how the copy was leaving. Once it was clear the traffic travelled in a tunnel with no port, and the physical port was the customer uplink, the right first move was the one the network team made: block the outside address at the border. Next time I'd ask how the data is leaving before choosing what to block.
+2. **Ask what breaks before cutting something off.** I asked for the automation account to be disabled as soon as possible, before knowing it ran jobs on all 40 routers. Changing its password and restricting where it can be used from would have locked the intruder out without stopping automation. Before disabling an account or isolating a system, I now ask what depends on it.
+3. **Scope the whole reachable group in the first hour.** The test server could reach all 40 routers, but the comparison of the other 39 only happened that afternoon. I'd order it as soon as I learned the server's reach, and treat every router it could touch as suspect until checked.
+4. **Treat every account on the attacker's host as stolen.** The engineer's account sat in the test server's memory. I'd assume any credential used or stored on a compromised host is compromised, and reset them all at once instead of one at a time as they turn up.
+5. **Flag data exposure to the controller right away.** Customer traffic, including a hospital's, was being copied to an outside party. I'd tell the controller as soon as that was confirmed so legal and regulatory review could start that night, rather than leaving it until scoping was done.
+6. **Define closure in full from the start.** My first closure criteria covered accounts only. I now close against five checks: Entry, Accounts, Systems, Data and Watch.
 
 ## 10. Lessons learned and recommendations
 
