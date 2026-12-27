@@ -28,7 +28,7 @@ Every report follows the same outline:
 6. Containment, eradication and recovery: a decision log of my orders and why, plus who did what and when
 7. Indicators of compromise
 8. MITRE ATT&CK mapping
-9. What is still unknown
+9. What i'd do differently
 10. Lessons learned and recommendations, each with an owner
 
 ## How I close an incident
