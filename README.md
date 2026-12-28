@@ -1,6 +1,6 @@
 # Incident Response Case Reports
 
-Full incident response reports written from tabletop exercises I worked as **technical lead**: owning the investigation, scope, evidence, analyst tasking and containment recommendations, while a separate incident controller handled approvals, leadership updates and outside notifications.
+Full incident response reports written from tabletop exercise drills I worked as **technical lead**: owning the investigation, scope, evidence, analyst tasking and containment recommendations, while a separate incident controller handled approvals, leadership updates and outside notifications.
 
 > **Training exercises, fictional data.** The organizations, systems, accounts, addresses and people in these reports are invented. Where an exercise didn't set calendar dates or a time zone, the report assigns them and says so.
 
